@@ -1,0 +1,303 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lavender Café | Coffee & Happiness</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <nav class="navbar">
+            <a href="#" class="logo">
+                <i class="fa-solid fa-mug-hot"></i> Lavender<span>Café.</span>
+            </a>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#menu">Our Menu</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#reviews">Reviews</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <div class="nav-right">
+                <button class="cart-btn" id="cartButton">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span id="cartCount">0</span>
+                </button>
+
+                <button class="menu-toggle" id="menuToggle">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="subtitle">WELCOME TO LAVENDER CAFÉ</p>
+
+            <h1>Life Begins<br>After <span>Coffee.</span></h1>
+
+            <p class="hero-description">
+                Discover the perfect blend of rich coffee,
+                beautiful moments and unforgettable flavors.
+                Your happy place is just one cup away.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#menu" class="btn">Explore Menu <i class="fa-solid fa-arrow-right"></i></a>
+                <a href="#about" class="btn secondary-btn">Our Story</a>
+            </div>
+
+            <div class="hero-rating">
+                <div class="stars">★★★★★</div>
+                <p>Loved by coffee lovers everywhere</p>
+            </div>
+        </div>
+
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=900" alt="Delicious coffee">
+            <div class="floating-card">
+                <i class="fa-solid fa-heart"></i>
+                <div>
+                    <strong>Made with Love</strong>
+                    <p>Fresh every day</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features -->
+    <section class="features">
+        <div class="feature">
+            <i class="fa-solid fa-seedling"></i>
+            <h3>Fresh Beans</h3>
+            <p>Premium quality coffee beans.</p>
+        </div>
+
+        <div class="feature">
+            <i class="fa-solid fa-mug-hot"></i>
+            <h3>Perfect Taste</h3>
+            <p>Every cup made with passion.</p>
+        </div>
+
+        <div class="feature">
+            <i class="fa-solid fa-heart"></i>
+            <h3>Made with Love</h3>
+            <p>Happiness in every sip.</p>
+        </div>
+
+        <div class="feature">
+            <i class="fa-solid fa-clock"></i>
+            <h3>Fresh Daily</h3>
+            <p>Always freshly prepared.</p>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu-section" id="menu">
+        <div class="section-heading">
+            <p class="subtitle">OUR SPECIALITIES</p>
+            <h2>Discover Our <span>Menu</span></h2>
+            <p>Made with love, served with happiness.</p>
+        </div>
+
+        <div class="menu-grid">
+
+            <div class="coffee-card">
+                <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=600" alt="Cappuccino">
+                <div class="card-content">
+                    <span class="category">BEST SELLER</span>
+                    <h3>Cappuccino</h3>
+                    <p>Rich espresso with creamy milk foam.</p>
+                    <div class="card-bottom">
+                        <strong>$4.50</strong>
+                        <button class="add-btn" data-name="Cappuccino" data-price="4.50">+</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="coffee-card">
+                <img src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?w=600" alt="Latte">
+                <div class="card-content">
+                    <span class="category">CUSTOMER FAVOURITE</span>
+                    <h3>Vanilla Latte</h3>
+                    <p>Smooth espresso with sweet vanilla milk.</p>
+                    <div class="card-bottom">
+                        <strong>$5.00</strong>
+                        <button class="add-btn" data-name="Vanilla Latte" data-price="5.00">+</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="coffee-card">
+                <img src="https://images.unsplash.com/photo-1510591509098-f4fdc6d0ff04?w=600" alt="Americano">
+                <div class="card-content">
+                    <span class="category">CLASSIC</span>
+                    <h3>Americano</h3>
+                    <p>Bold espresso with hot water.</p>
+                    <div class="card-bottom">
+                        <strong>$3.50</strong>
+                        <button class="add-btn" data-name="Americano" data-price="3.50">+</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="coffee-card">
+                <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=600" alt="Mocha">
+                <div class="card-content">
+                    <span class="category">SWEET TREAT</span>
+                    <h3>Chocolate Mocha</h3>
+                    <p>Espresso mixed with delicious chocolate.</p>
+                    <div class="card-bottom">
+                        <strong>$5.50</strong>
+                        <button class="add-btn" data-name="Chocolate Mocha" data-price="5.50">+</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="coffee-card">
+                <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?w=600" alt="Iced coffee">
+                <div class="card-content">
+                    <span class="category">CHILLED LOVE</span>
+                    <h3>Iced Coffee</h3>
+                    <p>Refreshing cold coffee for sunny days.</p>
+                    <div class="card-bottom">
+                        <strong>$4.00</strong>
+                        <button class="add-btn" data-name="Iced Coffee" data-price="4.00">+</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="coffee-card">
+                <img src="https://images.unsplash.com/photo-1570968915860-54d5c301fa9f?w=600" alt="Macchiato">
+                <div class="card-content">
+                    <span class="category">SPECIAL BLEND</span>
+                    <h3>Caramel Macchiato</h3>
+                    <p>Espresso, creamy milk and caramel.</p>
+                    <div class="card-bottom">
+                        <strong>$5.25</strong>
+                        <button class="add-btn" data-name="Caramel Macchiato" data-price="5.25">+</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section" id="about">
+        <div class="about-image">
+            <img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?w=900" alt="Coffee shop interior">
+        </div>
+
+        <div class="about-content">
+            <p class="subtitle">OUR STORY</p>
+            <h2>A Little Cup of <span>Happiness</span></h2>
+
+            <p>
+                Lavender Café was created for people who believe
+                that coffee is more than just a drink. It's a feeling,
+                a moment of peace and a reason to smile.
+            </p>
+
+            <p>
+                We bring together premium coffee beans,
+                passionate baristas and a warm atmosphere
+                to make every visit special.
+            </p>
+
+            <a href="#contact" class="btn">Visit Our Café</a>
+        </div>
+    </section>
+
+    <!-- Reviews -->
+    <section class="reviews-section" id="reviews">
+        <div class="section-heading">
+            <p class="subtitle">HAPPY CUSTOMERS</p>
+            <h2>What People <span>Say</span></h2>
+        </div>
+
+        <div class="review-grid">
+            <div class="review-card">
+                <div class="stars">★★★★★</div>
+                <p>"The coffee is amazing and the atmosphere is absolutely beautiful!"</p>
+                <h3>Sarah M.</h3>
+                <small>Coffee Lover</small>
+            </div>
+
+            <div class="review-card">
+                <div class="stars">★★★★★</div>
+                <p>"My favourite place to relax, enjoy coffee and spend time with friends."</p>
+                <h3>Emily R.</h3>
+                <small>Regular Customer</small>
+            </div>
+
+            <div class="review-card">
+                <div class="stars">★★★★★</div>
+                <p>"Beautiful place, delicious drinks and wonderful customer service!"</p>
+                <h3>Alex J.</h3>
+                <small>Happy Customer</small>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact-section" id="contact">
+        <div class="section-heading">
+            <p class="subtitle">GET IN TOUCH</p>
+            <h2>Let's Talk <span>Coffee</span></h2>
+            <p>Have a question? We'd love to hear from you.</p>
+        </div>
+
+        <form id="contactForm" class="contact-form">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea placeholder="Write your message..." rows="5" required></textarea>
+            <button type="submit" class="btn">Send Message</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <a href="#" class="logo">
+            <i class="fa-solid fa-mug-hot"></i> Lavender<span>Café.</span>
+        </a>
+
+        <p>Made with 💜 and coffee.</p>
+
+        <div class="social-icons">
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#"><i class="fa-brands fa-facebook"></i></a>
+            <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+        </div>
+
+        <p class="copyright">© 2026 Lavender Café. All Rights Reserved.</p>
+    </footer>
+
+    <!-- Cart Modal -->
+    <div class="cart-modal" id="cartModal">
+        <div class="cart-content">
+            <button class="close-cart" id="closeCart">&times;</button>
+            <h2>Your Shopping Bag 🛍️</h2>
+            <div id="cartItems"></div>
+            <h3>Total: $<span id="cartTotal">0.00</span></h3>
+            <button class="btn checkout-btn" id="checkoutBtn">Checkout</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
